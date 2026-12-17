@@ -31,3 +31,14 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Frontend
+creator-store-ui/node_modules/
+creator-store-ui/dist/
+creator-store-ui/.env
+creator-store-ui/.env.*
+!creator-store-ui/.env.example
+
+# macOS
+.DS_Store
+**/.DS_Store
